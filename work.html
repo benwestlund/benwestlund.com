@@ -208,7 +208,7 @@ figure:has(img[src="steady_quickhide.jpg"]){max-width:620px;}
 <header class="page-head">
   <span class="kicker">Case studies</span>
   <h1>Research that shapes what gets built</h1>
-  <p class="lede">Most of my work happens early in a project, before a team knows exactly what the problem is: finding the right people, talking with them, and turning what they say into decisions. Four projects below, two still in progress, plus a smaller course prototype.</p>
+  <p class="lede">Most of my work happens early in a project, before a team knows exactly what the problem is: finding the right people, talking with them, and turning what they say into decisions. Four projects below, one still in progress, plus a smaller course prototype.</p>
 </header>
 
 <nav class="jump" aria-label="Case studies on this page">
@@ -223,18 +223,29 @@ figure:has(img[src="steady_quickhide.jpg"]){max-width:620px;}
 <article class="case" id="xai-discharge">
   <div class="case-head">
     <div>
-      <span class="kicker">Case study · Human factors · In progress</span>
+      <span class="kicker">Case study · Human factors · Formative evaluation</span>
       <h2>Explainable AI for Discharge Planning</h2>
-      <p class="lede">AI models can flag which hospital patients are at high risk of being readmitted, but clinicians won't act on a recommendation they can't interrogate. Our team designed an interface that explains the reasoning behind an AI readmission score and turns it into suggested discharge actions, and we're testing it with the clinicians who plan discharges.</p>
+      <p class="lede">AI models can flag which hospital patients are at high risk of being readmitted, but clinicians won't act on a recommendation they can't interrogate. Our team designed an interface that explains the reasoning behind an AI readmission score and turns it into suggested discharge actions, then tested it with five clinical and care management staff. What they valued most wasn't the explanation itself but the link from each risk factor to something they could do.</p>
     </div>
     <dl class="facts">
-      <div><dt>My role</dt><dd>Led prototyping in Figma, co-developed the interview guide, conduct interviews, lead the qualitative analysis</dd></div>
-      <div><dt>Team</dt><dd>Team project, CHIP 711 (Carolina Health Informatics Program), UNC</dd></div>
-      <div><dt>Methods</dt><dd>Prototype comparison in simulated discharge cases, semi-structured interviews, thematic analysis</dd></div>
-      <div><dt>Participants so far</dt><dd>Nurses, case managers, and a physician</dd></div>
-      <div><dt>Status</dt><dd>Interviews underway</dd></div>
+      <div><dt>My role</dt><dd>Led prototyping in Figma, co-developed the interview guide, conducted interviews, led the qualitative analysis</dd></div>
+      <div><dt>Team</dt><dd>Five-person team project, CHIP 711 (Carolina Health Informatics Program), UNC</dd></div>
+      <div><dt>Methods</dt><dd>Prototype comparison in a simulated discharge case with think-aloud, semi-structured interviews, SUS, NASA-TLX, thematic analysis in NVivo</dd></div>
+      <div><dt>Participants</dt><dd>Five: an attending physician, an inpatient nurse, a case manager, a medical assistant, and a research intern</dd></div>
+      <div><dt>Timeline</dt><dd>Fall 2026, completed December 2026</dd></div>
     </dl>
   </div>
+
+  <section class="tldr" aria-label="Summary">
+    <h3>Summary</h3>
+    <dl>
+      <dt>Problem</dt><dd>Readmission risk scores in the EHR give clinicians a number with no reason behind it and no next step.</dd>
+      <dt>My role</dt><dd>Built both prototype versions, co-wrote the interview guide, ran interviews, and did the qualitative analysis.</dd>
+      <dt>Methods</dt><dd>Each participant planned a discharge on both versions while thinking aloud, then sat for a semi-structured interview and completed SUS and NASA-TLX.</dd>
+      <dt>Key insight</dt><dd>Participants trusted the factor-to-action links more than the percentages, planned to verify suggestions against the chart, and wanted each action to say who does it, how, and by when.</dd>
+      <dt>Outcome</dt><dd>Four of five preferred the checklist version. Three design implications: make verification cheap, turn prompts into assignable tasks, and keep human oversight around pre-selected defaults.</dd>
+    </dl>
+  </section>
 
   <div class="block prose">
     <span class="kicker">The problem</span>
@@ -267,19 +278,47 @@ figure:has(img[src="steady_quickhide.jpg"]){max-width:620px;}
       <li><b>The clinician stays in charge.</b> Actions that no factor points to, like a home health referral or heart failure teach-back, are listed but left for the clinician to choose, and nothing is final until they review the plan.</li>
       <li><b>Synthetic data only.</b> The patient, chart, and model output are invented; no real health information is used.</li>
     </ul>
-    <p>Pre-selecting the AI's suggestions saves time, but it also invites automation bias: finalizing a plan without really reviewing it. That tension is part of what the study is designed to surface, and the interviews ask directly about trust, transparency, and alert fatigue.</p>
+    <p>Pre-selecting the AI's suggestions saves time, but it also invites automation bias: finalizing a plan without really reviewing it. We built the study to surface that tension, and the interviews asked directly about trust and verification.</p>
   </div>
 
   <div class="block prose">
     <span class="kicker">The research</span>
-    <h3>How we're evaluating it</h3>
-    <p>Participants work through simulated discharge planning cases on the prototype, then sit for a semi-structured interview about how they decided what to do and how much they trusted the tool. The study design also compares task time, workload (NASA-TLX), and usability (SUS) across the two versions. It's framed with SEIPS 2.0, a human factors model that treats the person, task, technology, environment, and organization as one work system.</p>
-    <p>I co-developed the interview guide, I'm conducting the interviews (so far with nurses, case managers, and a physician), and I'm leading the qualitative analysis.</p>
+    <h3>How we evaluated it</h3>
+    <p>Over Zoom in November 2026, each participant planned the discharge first on Condition A and then on Condition B, talking through their reasoning as they worked. A semi-structured interview followed, covering preference, trust, verification, and what was missing, and participants then completed the System Usability Scale (SUS) and NASA-TLX. The study was framed with SEIPS 2.0, a human factors model that treats the person, task, technology, environment, and organization as one work system.</p>
+    <p>I coded the transcripts in NVivo with a codebook that combined codes drawn from the interview guide with codes that emerged from the data, then built a participant-level matrix to compare across roles and levels of discharge planning experience. Only the physician and the nurse plan inpatient discharges as part of their job, and that difference ended up shaping several of the findings.</p>
   </div>
 
-  <div class="note">
-    <h3>Coming to this page</h3>
-    <p>When interviews and analysis are done, I'll add who took part, what we learned about trust and workload, and the design changes that came out of it.</p>
+  <div class="block prose">
+    <span class="kicker">What we learned</span>
+    <h3>The value was in the link from risk to action</h3>
+    <div class="insights">
+      <div class="insight"><span class="tag">Preference</span><p>Four of five preferred Condition B, almost entirely because of the checklist. The inpatient nurse put it simply: she'd rather have one screen that tells her what the gap is and what to do next.</p></div>
+      <div class="insight"><span class="tag">Experience</span><p>The physician found the two versions close and many items obvious for a routine case. Less experienced participants said the checklist caught steps they'd missed, like the follow-up call, and the nurse valued it because nurses often inherit a patient hours before discharge.</p></div>
+      <div class="insight"><span class="tag">Trust</span><p>Four of five said they'd check suggestions against the chart or their own judgment. The one participant with the least discharge experience described no checking at all, the pattern automation bias research would predict.</p></div>
+      <div class="insight"><span class="tag">Explanation</span><p>Participants liked seeing risk broken into units of work, but gave the percentages little weight. The physician took them with a grain of salt, and the nurse said the high-risk label alone was probably enough.</p></div>
+      <div class="insight"><span class="tag">Actionability</span><p>The checklist said what to do but not who should do it, how, or by when. No one owned the follow-up call, the cardiology item had no time frame, and one participant wasn't sure what arranging transportation would involve.</p></div>
+      <div class="insight"><span class="tag">Blind spots</span><p>Participants doubted the tool could see what the EHR misses: admissions at outside hospitals, or family support you only learn by talking with the patient. Family came up in four interviews, and nothing on the checklist covered it.</p></div>
+    </div>
+    <p class="pull">Because both versions showed the contributing factors, these findings speak to the action checklist more than to the explanation alone. Explaining why a patient is high risk wasn't what moved people. Connecting each reason to a concrete next step was.</p>
+  </div>
+
+  <div class="block prose">
+    <span class="kicker">Design implications</span>
+    <h3>What the next version should do</h3>
+    <ul>
+      <li><b>Make verification cheap.</b> Most participants planned to check the suggestions, and the physician warned that heavy checking cancels out the benefit. Linking each suggestion to the chart evidence behind it supports checking without sending people back through the chart.</li>
+      <li><b>Turn prompts into tasks.</b> Each action should name who is responsible, how it gets done, and the deadline.</li>
+      <li><b>Keep the oversight features.</b> Pre-selected defaults shape decisions, and the least experienced participant didn't verify. Unchecking items, adding notes, and finalizing only by explicit action should stay.</li>
+      <li><b>Leave room for what the record doesn't hold.</b> Family support, patient preferences, and barriers that aren't documented need a place in the plan, with the clinician in control of the final version.</li>
+    </ul>
+  </div>
+
+  <div class="reflect">
+    <h3>What I'd do differently</h3>
+    <div class="prose">
+      <p>We set out to recruit 15 to 20 case managers and social workers who use Epic and ended up with five people by convenience, only two of whom plan discharges. The physician and the nurse gave the most grounded feedback, and the sample needed more people like them.</p>
+      <p>The design also can't separate its parts. Everyone saw Condition A first on the same patient, the conditions differed in both structure and input method, and we collected SUS and NASA-TLX once rather than per condition. The averages (SUS 85.5, NASA-TLX 20.8) say the prototype was usable and light on workload, but not which version drove that. Next time I'd counterbalance the order, score each condition separately, and vary explanation and recommendations independently.</p>
+    </div>
   </div>
 </article>
 
